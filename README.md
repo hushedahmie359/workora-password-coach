@@ -93,3 +93,10 @@ The report includes labels, strength, estimates, policy details, and the identif
 - `data/common-words.txt` — common-word practice data
 - `data/breached-sample.txt` — synthetic breach-list practice data
 - `data/practice-passwords.csv` — practice passwords and labels
+## Screenshots
+
+### Password Ratings (`coach.py`)
+![Coach Ratings](coach-ratings.png)
+
+### Automated Checks Passed (`check.py` — 15/15)
+![Automated Checks Passed](check-passed.png)
